@@ -1,0 +1,1 @@
+Mudança realizada na nova implementação para o gestor
